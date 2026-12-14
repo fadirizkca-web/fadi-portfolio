@@ -11,15 +11,14 @@
     "babel-loader": "^10.0.0",
     "nodemon": "^3.1.14"
   },
-  
-"scripts": {
-  "dev": "nodemon server.js",
-  "start": "node server.js",
-  "build": "npm --prefix client run build",
-  "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-  "preview": "vite preview",
-  "create-admin": "node scripts/create-admin.js"
-},
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "build": "npm --prefix client run build",
+    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "create-admin": "node scripts/create-admin.js"
+  },
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "body-parser": "^2.2.0",
@@ -35,7 +34,7 @@
     "jsonwebtoken": "^9.0.2",
     "lodash": "^4.17.21",
     "method-override": "^3.0.0",
-    "mongoose": "^8.18.2"
+    "mongoose": "^9.13.5"
   },
   "allowScripts": {
     "nodemon@1.19.4": true

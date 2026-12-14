@@ -2,10 +2,10 @@
 import { useEffect, useState } from "react";
 import apiRequest from "./api";
 
-import databaseProject from "./assets/project-database.png";
-import linuxProject from "./assets/project-linux.png";
-import requirementsProject from "./assets/project-requirements.png";
-import webProject from "./assets/project-web.png";
+import databaseProject from "./assets/project-database.webp";
+import linuxProject from "./assets/project-linux.webp";
+import requirementsProject from "./assets/project-requirements.webp";
+import webProject from "./assets/project-web.webp";
 
 // Match database image keys to existing local images.
 const projectImages = {
