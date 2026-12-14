@@ -1,4 +1,4 @@
-import profileImage from './assets/profile.jpg';
+import profileImage from './assets/profile.webp';
 
 function About() {
 
@@ -36,6 +36,8 @@ function About() {
               className="profile-image"
               src={profileImage}
               alt="Portrait of Fadi Rizk"
+              fetchPriority="high"
+              decoding="async"
             />
 
           </div>

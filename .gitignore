@@ -33,3 +33,8 @@ backups/
 *.njsproj
 *.sln
 *.sw?
+
+# Cypress generated files
+client/cypress/videos/
+client/cypress/screenshots/
+client/cypress/downloads/
